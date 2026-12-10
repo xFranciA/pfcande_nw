@@ -1,0 +1,11 @@
+Options -Indexes
+
+<FilesMatch "^(parameters\.env|renameTo_parameters\.env|composer\.(json|lock)|nav\.config\.json|README\.md|\.gitignore)$">
+    Require all denied
+</FilesMatch>
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^(src|vendor|docs|tools)(/|$) - [F,L]
+    RewriteRule (^|/)\.git(/|$) - [F,L]
+</IfModule>

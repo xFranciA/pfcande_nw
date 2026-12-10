@@ -1,0 +1,35 @@
+SET NAMES utf8mb4;
+INSERT INTO `categories` (`catId`, `catName`, `catDsc`, `catStatus`) VALUES
+(1, 'Navidad y Fin de Año', 'Árboles, esferas, renos y sets de temporada pintados a mano.', 'ACT'),
+(2, 'Eventos, Bodas y Graduaciones', 'Recuerdos personalizados para celebraciones especiales.', 'ACT'),
+(3, 'Flores, Botánica y Figuras', 'Rosas en relieve, ramos de cera, hongos y figuras decorativas.', 'ACT'),
+(4, 'Velas en Recipiente y Aromáticas', 'Frascos y vasos de soja con aromas que calman y transforman tu espacio.', 'ACT'),
+(5, 'Fechas Especiales', 'Ediciones para el Día del Maestro y pedidos grupales.', 'ACT');
+
+INSERT INTO `products` (`catId`, `productName`, `productDsc`, `productPrice`, `productStock`, `productStatus`) VALUES
+(1, 'Esferas navideñas en cuenco', 'Cuencos de cera de soja con flor de pascua y acebo, acompañados de esferas con detalles dorados.', 180.00, 12, 'ACT'),
+(1, 'Árbol de Navidad en espiral', 'Árbol de cera de soja en forma de espiral, acabado verde y etiqueta CANDE.', 150.00, 15, 'ACT'),
+(1, 'Mini árboles navideños', 'Pequeños árboles de cera en bolsa de organza con etiqueta, ideales como recuerdo.', 45.00, 40, 'ACT'),
+(1, 'Reno navideño con lazo', 'Figura de reno en cera de soja blanca con lazo de satén rojo.', 140.00, 10, 'ACT'),
+(1, 'Frasco navideño CANDE', 'Vela aromática en frasco de vidrio con tapa dorada, en tonos verde y rojo.', 160.00, 20, 'ACT'),
+(1, 'Ángel navideño', 'Ángel de cera de soja presentado en caja individual.', 130.00, 12, 'ACT'),
+(1, 'Tabletas navideñas de acebo', 'Tabletas aromáticas con hojas de acebo pintadas a mano y cordón para colgar.', 60.00, 30, 'ACT'),
+(2, 'Recuerdo para boda en caja', 'Vela en caja transparente individual con lazo de satén verde olivo.', 85.00, 30, 'ACT'),
+(2, 'Frasco recuerdo en organza', 'Mini frasco de vela con lazo dorado y bolsa de organza, listo para entregar.', 75.00, 30, 'ACT'),
+(2, 'Birretes de graduación por mayor', 'Velas en forma de birrete con borla dorada para recuerdos de graduación.', 95.00, 40, 'ACT'),
+(2, 'Vela birrete de graduación', 'Birrete de cera de soja en tono crema con borla dorada.', 110.00, 20, 'ACT'),
+(2, 'Frasco personalizado con nombre', 'Vela en frasco con tapa dorada y etiqueta personalizada con el nombre que elijas.', 120.00, 25, 'ACT'),
+(3, 'Suculenta en maceta de barro', 'Vela en forma de suculenta dentro de maceta de barro.', 150.00, 12, 'ACT'),
+(3, 'Virgencita con lazo dorado', 'Figura religiosa de cera con flores secas y lazo dorado.', 190.00, 8, 'ACT'),
+(3, 'Rosa en maceta', 'Rosa de cera de soja en maceta decorada con flores secas.', 160.00, 12, 'ACT'),
+(3, 'Pila de libros', 'Vela en forma de libros apilados, disponible en rosa y café.', 150.00, 10, 'ACT'),
+(3, 'Hongos decorativos', 'Hongos de cera en tonos fucsia y amarillo.', 130.00, 10, 'ACT'),
+(3, 'Peonía roja', 'Flor de peonía de cera de soja pintada a mano.', 170.00, 8, 'ACT'),
+(4, 'Velas postre en copa', 'Velas aromáticas en copa de vidrio con decoración tipo postre.', 220.00, 10, 'ACT'),
+(4, 'Frasco con flores prensadas', 'Vela de soja en frasco con flores prensadas y tapa de madera.', 280.00, 12, 'ACT'),
+(4, 'Granos de café aromáticos', 'Tabletas aromáticas en forma de grano de café.', 90.00, 25, 'ACT'),
+(4, 'Pétalos de rosa', 'Vela de soja en frasco de vidrio con tapa de madera, aroma pétalos de rosa.', 280.00, 15, 'ACT'),
+(5, 'Frasco Feliz día del Maestro', 'Vela en frasco con etiqueta temática para el Día del Maestro.', 200.00, 15, 'ACT'),
+(5, 'Lápices Día del Maestro', 'Velas en forma de lápiz con tarjeta de Feliz día del Maestro.', 60.00, 40, 'ACT'),
+(5, 'Flor Día del Maestro', 'Flor de cera en empaque individual con tarjeta del Día del Maestro.', 55.00, 40, 'ACT'),
+(5, 'Vaso Mejor mamá del mundo', 'Vela en vaso de vidrio con rosa de cera y diseño Mejor mamá del mundo.', 230.00, 12, 'ACT');

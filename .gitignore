@@ -1,0 +1,9 @@
+parameters.env
+.DS_Store
+vendor
+.phpdoc
+data
+.vscode
+docs/manual_tecnico
+composer.lock
+phpdoc.dist.xml

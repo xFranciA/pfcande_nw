@@ -1,0 +1,36 @@
+{
+  "public": [
+    {
+      "id": "Menu_Catalogo",
+      "nav_url": "index.php?page=Catalogo_Catalogo",
+      "nav_label": "<i class=\"fas fa-store\"></i>&nbsp;Catálogo"
+    },
+    {
+      "id": "Menu_Carretilla",
+      "nav_url": "index.php?page=Cart_Carretilla",
+      "nav_label": "<i class=\"fas fa-shopping-bag\"></i>&nbsp;Carretilla"
+    },
+    {
+      "id": "Menu_SignIn",
+      "nav_url": "index.php?page=Sec_Login",
+      "nav_label": "<i class=\"fas fa-sign-in-alt\"></i>&nbsp;Iniciar Sesión"
+    },
+    {
+      "id": "Menu_SignUp",
+      "nav_url": "index.php?page=Sec_Register",
+      "nav_label": "<i class=\"fas fa-user-plus\"></i>&nbsp;Crear Cuenta"
+    }
+  ],
+  "private": [
+    {
+      "id": "Menu_MisCompras",
+      "nav_url": "index.php?page=Transacciones_MisCompras",
+      "nav_label": "<i class=\"fas fa-receipt\"></i>&nbsp;Mis Compras"
+    },
+    {
+      "id": "Menu_Mnt_Producto_List",
+      "nav_url": "index.php?page=Mnt-Products-ProductList",
+      "nav_label": "<i class=\"fas fa-boxes\"></i>&nbsp;Productos"
+    }
+  ]
+}
