@@ -30,3 +30,14 @@
     <a class="btn-cande" href="https://www.instagram.com/candevelasart/" target="_blank" rel="noopener"><i class="fab fa-instagram"></i> @candevelasart</a>
   </div>
 </section>
+<section class="section">
+  <div class="section-head">
+    <h2>Novedades</h2>
+    <a class="btn-cande small" href="index.php?page=Catalogo_Catalogo">Ver todo <i class="fas fa-arrow-right"></i></a>
+  </div>
+  <div class="product-grid">
+    {{foreach destacados}}
+    {{include catalogo/productcard}}
+    {{endfor destacados}}
+  </div>
+</section>
