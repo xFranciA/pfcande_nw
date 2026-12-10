@@ -45,6 +45,10 @@ class Dao {
 
                 )
             );
+            if ($_timezone !== "") {
+                $_offset = (new \DateTime("now", new \DateTimeZone($_timezone)))->format("P");
+                self::$_conn->exec("SET time_zone = '" . $_offset . "'");
+            }
         }
         return self::$_conn;
     }
